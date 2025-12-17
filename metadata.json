@@ -1,0 +1,5 @@
+{
+  "name": "Autonomous Company Intelligence Agent",
+  "description": "An offline-first AI dashboard that analyzes company domains to extract structured intelligence, relationships, and industry classifications using local-first principles and LLM analysis.",
+  "requestFramePermissions": []
+}
